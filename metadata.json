@@ -1,0 +1,6 @@
+{
+  "name": "Quote Challenge",
+  "description": "Theater-themed movie, TV, sitcom, and cartoon quote trivia game by QC Challenger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
